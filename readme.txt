@@ -3,11 +3,10 @@ Contributors: Archetyped
 Donate link: http://gum.co/slb-donate
 License: GPLv2
 Tags: favicon, icon, image, mobile, customization
-Requires at least: 6.6
-Tested up to: 7.0
+Requires at least: 6.8
+Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.2.12
-
+Stable tag: 1.3.1
 
 Easily set site favicon and even rotate through multiple icons
 
@@ -41,6 +40,9 @@ Favicon Rotator makes it easy to customize the favicon for your site.  Just add 
 
 == Upgrade Notice ==
 
+= 1.3.1 =
+Security hardening and supported WordPress version changes
+
 = 1.3.0 =
 Security hardening and code modernization.
 
@@ -57,6 +59,12 @@ Security-related fixes and minimum PHP version updated (8.2+)
 2. Favicon submenu in Appearance menu
 
 == Changelog ==
+
+= 1.3.1 =
+
+* Update: Confirm WordPress 7.2 compatibility
+* Update: Minimum WordPress version updated to 6.8
+* Optimize: Security hardnening
 
 = 1.3.0 =
 

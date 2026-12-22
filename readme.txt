@@ -40,6 +40,9 @@ Favicon Rotator makes it easy to customize the favicon for your site.  Just add 
 
 == Upgrade Notice ==
 
+= 1.3.1 =
+Security hardening and supported WordPress version changes
+
 = 1.3.0 =
 Security hardening and code modernization.
 
@@ -56,6 +59,12 @@ Security-related fixes and minimum PHP version updated (8.2+)
 2. Favicon submenu in Appearance menu
 
 == Changelog ==
+
+= 1.3.1 =
+
+* Update: Confirm WordPress 7.2 compatibility
+* Update: Minimum WordPress version updated to 6.8
+* Optimize: Security hardening
 
 = 1.3.0 =
 

@@ -361,8 +361,8 @@ class FVRT_Media extends FVRT_Base {
 		}
 
 		// Display default UI.
-		// Determine media type.
-		$type = ( isset( $_REQUEST['type'] ) ) ? sanitize_text_field( wp_unslash( $_REQUEST['type'] ) ) : $this->var_type;
+		// Set media type.
+		$type = $this->var_type;
 		// Determine UI to use (disk or URL upload).
 		$upload_form = ( isset( $_GET['tab'] ) && 'type_url' === $_GET['tab'] ) ? 'media_upload_type_url_form' : 'media_upload_type_form';
 		// Load UI.

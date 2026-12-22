@@ -351,7 +351,7 @@ class FVRT_Media extends FVRT_Base {
 		// Handle HTML upload.
 		if ( isset( $_POST['html-upload'] ) && ! empty( $_FILES ) ) {
 			check_admin_referer( 'media-form' );
-			$post_id = isset( $_REQUEST['post_id'] ) ? sanitize_key( $_REQUEST['post_id'] ) : 0;
+			$post_id = 0;
 			$id = media_handle_upload( 'async-upload', $post_id );
 			// Clear uploaded files.
 			unset( $_FILES );

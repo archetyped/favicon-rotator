@@ -10,7 +10,7 @@
  * Plugin URI: http://archetyped.com/tools/favicon-rotator/
  * Description: Easily set site favicon and even rotate through multiple icons
  * License: GPLv2
- * Version: 0.0.0-dev
+ * Version: 1.3.1
  * Requires at least: 6.8
  * Requires PHP: 8.2
  * Text Domain: favicon-rotator
